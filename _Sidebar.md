@@ -4,5 +4,5 @@
 
 #### Data [house-cleaning:](https://github.com/SkyRanger05/UL-Crypto/wiki/datacleanup):
 
-#### Data transforming/normalizing:
+#### Data [transforming/normalizing](https://github.com/SkyRanger05/UL-Crypto/wiki/normal)
 
